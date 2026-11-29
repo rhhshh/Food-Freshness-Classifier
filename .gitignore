@@ -1,0 +1,16 @@
+# dataset and model files
+dataset/
+data/
+*.h5
+*.keras
+*.pt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
