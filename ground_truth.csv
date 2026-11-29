@@ -1,0 +1,73 @@
+filename,filepath,ingredient_type,ingredient_name,freshness_label,filename_in_our_test_folder
+0999.png,data/fruit/apple/FreshApple/0001.png,fruit,apple,fresh,53.jpg
+0999.png,data/fruit/apple/RottenApple/0001.png,fruit,apple,not fresh,52.jpg
+0603.jpg,data/fruit/strawberry/FreshStrawberry/0001.jpg,fruit,strawberry,fresh,30.jpg
+0595.jpg,data/fruit/strawberry/RottenStrawberry/0001.jpg,fruit,strawberry,not fresh,27.jpg
+0592.jpg,data/fruit/mango/RottenMango/0001.jpg,fruit,mango,not fresh,25.jpg
+0604.jpg,data/fruit/mango/FreshMango/0001.jpg,fruit,mango,fresh,31.jpg
+0999.png,data/fruit/banana/FreshBanana/0001.png,fruit,banana,fresh,51.jpg
+0999.png,data/fruit/banana/RottenBanana/0001.png,fruit,banana,not fresh,50.jpg
+0999.png,data/fruit/orange/FreshOrange/0001.png,fruit,orange,fresh,49.jpg
+0999.png,data/fruit/orange/RottenOrange/0001.png,fruit,orange,not fresh,48.jpg
+0999.jpg,data/meat/FreshMeat/0001.jpg,meat,meat,fresh,47.jpg
+0623.jpg,data/meat/RottenMeat/0001.jpg,meat,meat,not fresh,35.jpg
+0900.jpg,data/vegetable/capsicum/RottenCapsicum/0001.jpg,vegetable,bellpepper,not fresh,39.jpg
+0989.jpg,data/vegetable/capsicum/Freshcapsicum/0001.jpg,vegetable,bellpepper,fresh,41.jpg
+0900.jpg,data/vegetable/spinach/RottenSpinach/0001.jpg,vegetable,spinach,not fresh,04.jpg
+0086.jpg,data/vegetable/spinach/FreshSpinach/0001.jpg,vegetable,spinach,fresh,07.jpg
+0634.png,data/vegetable/okra/FreshOkra/0001.png,vegetable,okra,fresh,37.jpg
+0337.png,data/vegetable/okra/RottenOkra/0001.png,vegetable,okra,not fresh,19.jpg
+0999.jpg,data/vegetable/potato/FreshPotato/0001.jpg,vegetable,potato,fresh,55.jpg
+0999.png,data/vegetable/potato/RottenPotato/0001.png,vegetable,potato,not fresh,57.jpg
+0999.png,data/vegetable/cucumber/RottenCucumber/0001.png,vegetable,cucumber,not fresh,44.jpg
+0999.jpg,data/vegetable/cucumber/FreshCucumber/0001.jpg,vegetable,cucumber,fresh,46.jpg
+0590.jpg,data/vegetable/bellpepper/RottenBellpepper/0001.jpg,vegetable,bellpepper,not fresh,23.jpg
+0610.jpg,data/vegetable/bellpepper/FreshBellpepper/0001.jpg,vegetable,bellpepper,fresh,33.jpg
+0017.jpg,data/vegetable/broccoli/FreshBroccoli/0001.jpg,vegetable,broccoli,fresh,01.jpg
+0029.jpg,data/vegetable/broccoli/RottenBroccoli/0001.jpg,vegetable,broccoli,not fresh,03.jpg
+0326.jpg,data/vegetable/bittergourd/Freshbittergourd/0001.jpg,vegetable,bittergourd,fresh,17.jpg
+0356.jpg,data/vegetable/bittergourd/Rottenbittergourd/0001.jpg,vegetable,bittergourd,not fresh,21.jpg
+0999.png,data/vegetable/tomato/FreshTomato/0001.png,vegetable,tomato,fresh,54.jpg
+0999.png,data/vegetable/tomato/RottenTomato/0001.png,vegetable,tomato,not fresh,56.jpg
+0999.jpg,data/vegetable/carrot/FreshCarrot/0001.jpg,vegetable,carrot,fresh,45.jpg
+0999.jpg,data/vegetable/carrot/RottenCarrot/0001.jpg,vegetable,carrot,not fresh,43.jpg
+0280.jpg,data/bread/RottenBread/0001.jpg,bread,bread,not fresh,13.jpg
+0190.jpg,data/bread/FreshBread/0001.jpg,bread,bread,fresh,10.jpg
+0298.jpg,data/dairy/RottenDairy/0001.jpg,dairy,dairy,not fresh,15.jpg
+0203.jpg,data/dairy/FreshDairy/0001.jpg,dairy,dairy,fresh,11.jpg
+1000.png,data/fruit/apple/FreshApple/0002.png,fruit,apple,fresh,68.jpg
+1000.png,data/fruit/apple/RottenApple/0002.png,fruit,apple,not fresh,67.jpg
+0002.jpg,data/fruit/strawberry/FreshStrawberry/0002.jpg,fruit,strawberry,fresh,29.jpg
+0596.jpg,data/fruit/strawberry/RottenStrawberry/0002.jpg,fruit,strawberry,not fresh,28.jpg
+0593.jpg,data/fruit/mango/RottenMango/0002.jpg,fruit,mango,not fresh,26.jpg
+0605.jpg,data/fruit/mango/FreshMango/0002.jpg,fruit,mango,fresh,32.jpg
+1000.png,data/fruit/banana/FreshBanana/0002.png,fruit,banana,fresh,66.jpg
+1000.png,data/fruit/banana/RottenBanana/0002.png,fruit,banana,not fresh,65.jpg
+1000.png,data/fruit/orange/FreshOrange/0002.png,fruit,orange,fresh,64.jpg
+1000.png,data/fruit/orange/RottenOrange/0002.png,fruit,orange,not fresh,63.jpg
+1000.jpg,data/meat/FreshMeat/0002.jpg,meat,meat,fresh,62.jpg
+0624.jpg,data/meat/RottenMeat/0002.jpg,meat,meat,not fresh,36.jpg
+0901.jpg,data/vegetable/capsicum/RottenCapsicum/0002.jpg,vegetable,bellpepper,not fresh,40.jpg
+0990.jpg,data/vegetable/capsicum/Freshcapsicum/0002.jpg,vegetable,bellpepper,fresh,42.jpg
+0901.jpg,data/vegetable/spinach/RottenSpinach/0002.jpg,vegetable,spinach,not fresh,06.jpg
+0087.jpg,data/vegetable/spinach/FreshSpinach/0002.jpg,vegetable,spinach,fresh,08.jpg
+0635.png,data/vegetable/okra/FreshOkra/0002.png,vegetable,okra,fresh,38.jpg
+0338.png,data/vegetable/okra/RottenOkra/0002.png,vegetable,okra,not fresh,20.jpg
+1000.jpg,data/vegetable/potato/FreshPotato/0002.jpg,vegetable,potato,fresh,71.jpg
+1000.png,data/vegetable/potato/RottenPotato/0002.png,vegetable,potato,not fresh,59.jpg
+1000.png,data/vegetable/cucumber/RottenCucumber/0002.png,vegetable,cucumber,not fresh,69.jpg
+1000.jpg,data/vegetable/cucumber/FreshCucumber/0002.jpg,vegetable,cucumber,fresh,61.jpg
+0591.jpg,data/vegetable/bellpepper/RottenBellpepper/0002.jpg,vegetable,bellpepper,not fresh,24.jpg
+0611.jpg,data/vegetable/bellpepper/FreshBellpepper/0002.jpg,vegetable,bellpepper,fresh,34.jpg
+0018.jpg,data/vegetable/broccoli/FreshBroccoli/0002.jpg,vegetable,broccoli,fresh,02.jpg
+0030.jpg,data/vegetable/broccoli/RottenBroccoli/0002.jpg,vegetable,broccoli,not fresh,05.jpg
+0327.jpg,data/vegetable/bittergourd/Freshbittergourd/0002.jpg,vegetable,bittergourd,fresh,18.jpg
+0357.jpg,data/vegetable/bittergourd/Rottenbittergourd/0002.jpg,vegetable,bittergourd,not fresh,22.jpg
+1000.png,data/vegetable/tomato/FreshTomato/0002.png,vegetable,tomato,fresh,70.jpg
+1000.png,data/vegetable/tomato/RottenTomato/0002.png,vegetable,tomato,not fresh,72.jpg
+1000.jpg,data/vegetable/carrot/FreshCarrot/0002.jpg,vegetable,carrot,fresh,60.jpg
+0002.jpg,data/vegetable/carrot/RottenCarrot/0002.jpg,vegetable,carrot,not fresh,58.jpg
+0281.jpg,data/bread/RottenBread/0002.jpg,bread,bread,not fresh,14.jpg
+0189.jpg,data/bread/FreshBread/0002.jpg,bread,bread,fresh,09.jpg
+0299.jpg,data/dairy/RottenDairy/0002.jpg,dairy,dairy,not fresh,16.jpg
+0204.jpg,data/dairy/FreshDairy/0002.jpg,dairy,dairy,fresh,12.jpg

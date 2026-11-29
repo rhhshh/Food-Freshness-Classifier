@@ -1,0 +1,73 @@
+filename,predicted_group,predicted_food,predicted_freshness
+01.jpg,vegetable,bellpepper,unknown
+02.jpg,vegetable,bellpepper,unknown
+03.jpg,fruit,banana,not fresh
+04.jpg,vegetable,broccoli,not fresh
+05.jpg,vegetable,broccoli,not fresh
+06.jpg,fruit,strawberry,not fresh
+07.jpg,vegetable,broccoli,fresh
+08.jpg,vegetable,broccoli,fresh
+09.jpg,fruit,mango,not fresh
+10.jpg,fruit,orange,fresh
+11.jpg,fruit,banana,not fresh
+12.jpg,vegetable,potato,not fresh
+13.jpg,vegetable,potato,not fresh
+14.jpg,fruit,orange,not fresh
+15.jpg,fruit,mango,fresh
+16.jpg,vegetable,carrot,fresh
+17.jpg,vegetable,broccoli,not fresh
+18.jpg,vegetable,bellpepper,unknown
+19.png,fruit,mango,not fresh
+20.png,fruit,mango,not fresh
+21.jpg,bread,bread,not fresh
+22.jpg,fruit,mango,not fresh
+23.jpg,vegetable,potato,not fresh
+24.jpg,fruit,orange,not fresh
+25.jpg,fruit,mango,not fresh
+26.jpg,fruit,mango,not fresh
+27.jpg,fruit,apple,not fresh
+28.jpg,bread,bread,not fresh
+29.jpg,bread,bread,not fresh
+30.jpg,bread,bread,not fresh
+31.png,vegetable,potato,fresh
+32.png,vegetable,potato,fresh
+33.jpg,fruit,apple,not fresh
+34.jpg,bread,bread,not fresh
+35.jpg,vegetable,potato,not fresh
+36.jpg,vegetable,potato,not fresh
+37.png,fruit,mango,not fresh
+38.png,vegetable,broccoli,fresh
+39.jpg,vegetable,bellpepper,unknown
+40.jpg,fruit,mango,not fresh
+41.jpg,vegetable,bellpepper,unknown
+42.jpg,vegetable,bellpepper,unknown
+43.jpg,vegetable,bellpepper,unknown
+44.png,vegetable,bellpepper,unknown
+45.jpg,fruit,mango,fresh
+46.png,vegetable,bellpepper,unknown
+47.jpg,vegetable,potato,not fresh
+48.png,fruit,orange,not fresh
+49.png,fruit,orange,fresh
+50.png,bread,bread,not fresh
+51.png,vegetable,potato,fresh
+52.png,fruit,orange,fresh
+53.png,vegetable,potato,fresh
+54.jpg,fruit,apple,fresh
+55.png,fruit,mango,not fresh
+56.jpg,bread,bread,not fresh
+57.png,fruit,mango,not fresh
+58.jpg,fruit,mango,not fresh
+59.png,fruit,mango,not fresh
+60.jpg,vegetable,bellpepper,unknown
+61.png,vegetable,bellpepper,unknown
+62.jpg,bread,bread,not fresh
+63.png,vegetable,potato,fresh
+64.png,fruit,orange,fresh
+65.png,vegetable,carrot,fresh
+66.png,vegetable,potato,not fresh
+67.png,fruit,orange,fresh
+68.png,fruit,orange,not fresh
+69.jpg,vegetable,bellpepper,unknown
+70.png,vegetable,bellpepper,unknown
+71.jpg,fruit,mango,fresh
+72.png,meat,meat,not fresh

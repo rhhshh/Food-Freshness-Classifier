@@ -1,0 +1,73 @@
+filename,predicted_group,predicted_food,predicted_freshness
+01.jpg,vegetable,broccoli,fresh
+02.jpg,vegetable,broccoli,not fresh
+03.jpg,vegetable,broccoli,not fresh
+04.jpg,vegetable,spinach,not fresh
+05.jpg,vegetable,broccoli,not fresh
+06.jpg,vegetable,spinach,not fresh
+07.jpg,vegetable,spinach,fresh
+08.jpg,vegetable,spinach,fresh
+09.jpg,bread,bread,fresh
+10.jpg,bread,bread,fresh
+11.jpg,dairy,dairy,fresh
+12.jpg,dairy,dairy,fresh
+13.jpg,bread,bread,not fresh
+14.jpg,bread,bread,not fresh
+15.jpg,dairy,dairy,not fresh
+16.jpg,dairy,dairy,not fresh
+17.jpg,vegetable,bittergourd,fresh
+18.jpg,vegetable,bittergourd,fresh
+19.png,vegetable,okra,not fresh
+20.png,vegetable,okra,not fresh
+21.jpg,vegetable,bittergourd,not fresh
+22.jpg,vegetable,bittergourd,not fresh
+23.jpg,vegetable,bellpepper,not fresh
+24.jpg,vegetable,bellpepper,not fresh
+25.jpg,fruit,mango,not fresh
+26.jpg,fruit,mango,not fresh
+27.jpg,fruit,strawberry,not fresh
+28.jpg,fruit,strawberry,not fresh
+29.jpg,fruit,strawberry,fresh
+30.jpg,fruit,strawberry,fresh
+31.png,fruit,mango,fresh
+32.png,fruit,mango,fresh
+33.jpg,vegetable,bellpepper,not fresh
+34.jpg,vegetable,bellpepper,fresh
+35.jpg,meat,meat,not fresh
+36.jpg,meat,meat,not fresh
+37.png,vegetable,okra,fresh
+38.png,vegetable,okra,fresh
+39.jpg,vegetable,bellpepper,not fresh
+40.jpg,vegetable,bellpepper,not fresh
+41.jpg,vegetable,bellpepper,fresh
+42.jpg,vegetable,bellpepper,fresh
+43.jpg,vegetable,carrot,not fresh
+44.png,vegetable,cucumber,not fresh
+45.jpg,vegetable,carrot,fresh
+46.png,vegetable,cucumber,fresh
+47.jpg,meat,meat,fresh
+48.png,fruit,orange,not fresh
+49.png,fruit,orange,fresh
+50.png,fruit,banana,not fresh
+51.png,fruit,banana,fresh
+52.png,fruit,apple,not fresh
+53.png,fruit,apple,fresh
+54.jpg,vegetable,tomato,fresh
+55.png,vegetable,potato,fresh
+56.jpg,vegetable,tomato,not fresh
+57.png,vegetable,potato,not fresh
+58.jpg,vegetable,carrot,not fresh
+59.png,vegetable,potato,not fresh
+60.jpg,vegetable,carrot,fresh
+61.png,vegetable,cucumber,fresh
+62.jpg,meat,meat,fresh
+63.png,fruit,orange,not fresh
+64.png,fruit,orange,fresh
+65.png,fruit,banana,not fresh
+66.png,fruit,banana,fresh
+67.png,fruit,apple,not fresh
+68.png,fruit,apple,fresh
+69.jpg,vegetable,cucumber,not fresh
+70.png,vegetable,tomato,fresh
+71.jpg,vegetable,potato,fresh
+72.png,vegetable,cucumber,not fresh
